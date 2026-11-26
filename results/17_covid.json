@@ -1,0 +1,14 @@
+{
+  "dataset": "Kaggle COVID-19 Dataset (Meir Nizri)",
+  "rows": 151077,
+  "positive_share": 0.44914182833919125,
+  "best_model": "Random Forest",
+  "Logistic Regression_auc": 0.6079270046860786,
+  "Logistic Regression_sensitivity": 0.5741654999631567,
+  "Logistic Regression_specificity": 0.5847401622108741,
+  "Logistic Regression_threshold": 0.49263282728963154,
+  "Random Forest_auc": 0.6148896055477087,
+  "Random Forest_sensitivity": 0.5312062486183774,
+  "Random Forest_specificity": 0.6331030339441274,
+  "Random Forest_threshold": 0.5093435801943889
+}

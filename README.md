@@ -2,7 +2,7 @@
 
 Hands-on labs for the **AI Training Level 1** course I completed at the Huawei ICT Academy (HCIA-AI V4.0 syllabus, 351 slides).
 This repo is *not* the official Huawei certification exam; it is the practical work I did to go with the course.
-Every algorithm the course teaches (Project 2 aside, see the end) has a notebook here, in the same order as the slides, and every notebook runs end to end
+Every algorithm and both course projects have a notebook here, in the same order as the slides, and every notebook runs end to end
 and reports metrics on held-out data. [`COURSE_COVERAGE.md`](COURSE_COVERAGE.md) maps each slide range to its notebook.
 
 ## Course map and results
@@ -25,6 +25,7 @@ and reports metrics on held-out data. [`COURSE_COVERAGE.md`](COURSE_COVERAGE.md)
 | 14 | [`14_rnn_lstm_time_series`](notebooks/14_rnn_lstm_time_series.ipynb) | RNN and LSTM | Daily births 1959 (GitHub copy) | Test MAE: LSTM 5.17, SimpleRNN 5.2, mean-of-7-days baseline 5.66, yesterday baseline 6.21 births/day |
 | 15 | [`15_sklearn_workflow_digits`](notebooks/15_sklearn_workflow_digits.ipynb) | scikit-learn workflow, model persistence | digits (UCI, bundled) | 10/10 on the slide's last-10 check; held-out accuracy 0.9889; pickle and joblib reload verified |
 | 16 | [`16_project1_dna_naive_bayes`](notebooks/16_project1_dna_naive_bayes.ipynb) | Project 1: DNA classification with Naive Bayes | Human / chimpanzee / dog DNA (GitHub) | Human held-out accuracy 0.980 (macro-F1 0.977); bag of 6-mers alone only 0.609 macro-F1 in CV, 4 consecutive 6-mers fixes that |
+| 17 | [`17_project2_covid_classification`](notebooks/17_project2_covid_classification.ipynb) | Project 2: COVID-19 classification (correlation, ROC-AUC, sensitivity, specificity, report) | Kaggle COVID-19 Dataset (Meir Nizri, CC0) | Weak signal, reported as is: Random Forest AUC 0.615 (sens 0.53, spec 0.63), Logistic Regression AUC 0.608 on 151,077 distinct patient profiles |
 
 ## Run it
 
@@ -40,7 +41,8 @@ Total run time is about 7 minutes on a 2-core CPU.
 * **GitHub-hosted CSV files:** Titanic, Auto-MPG, Pima diabetes, SMS Spam Collection, Palmer penguins, daily births, human/chimp/dog DNA.
 * **Bundled with scikit-learn:** `digits` (the UCI optical-recognition-of-handwritten-digits test set).
 * **Course material:** `Salary.csv` and the play-tennis table from the slides.
-* Not used yet: Kaggle, AWS Open Data and web-scraped data. The first batch of datasets is deliberately small so the labs run anywhere.
+* **Kaggle:** COVID-19 Dataset by Meir Nizri (notebook 17). The 58 MB `Covid Data.csv` is not committed; download it from Kaggle and save it as `data/covid.csv`.
+* Not used yet: AWS Open Data and web-scraped data. The other datasets are deliberately small so the labs run anywhere.
 
 ## Read the numbers with care
 
@@ -49,8 +51,5 @@ Total run time is about 7 minutes on a 2-core CPU.
 * In notebook 12 the Dropout, L2 and early-stopping differences on 200 training images are within about one percentage point, which is within seed noise; they are reported, not claimed as wins.
 * In notebook 14 the LSTM beats the baselines by a small margin; daily births are mostly noise, so little improvement is possible.
 * In notebook 16 chimpanzee DNA is very close to human DNA, so the chimp score is not independent evidence; the dog score is the harder cross-species test.
+* In notebook 17 both models are weak (AUC about 0.61): age and history say little about whether a test is positive. Exact duplicate rows are removed before splitting (1,048,575 rows become 151,077), which changes the positive share from 37% to 45%.
 * Most datasets here are small and classic. They are for learning the algorithms, not production claims.
-
-## Still to do
-
-* **Project 2 (COVID-19 classification, slides 342-351):** the deck only shows the metrics (correlation, ROC-AUC, sensitivity, specificity, classification report), not the dataset. Those metrics are implemented in notebook 06; the project notebook will be added once the course dataset is available.

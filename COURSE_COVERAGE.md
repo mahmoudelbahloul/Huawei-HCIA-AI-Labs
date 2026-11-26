@@ -48,7 +48,7 @@ slide numbers, and shows which notebook in this repo practises it.
 | 34 | 324-333 | scikit-learn workflow on `digits`: load, fit, predict, save with pickle | `15` |
 | **Chapter 5: Projects** | | | |
 | 35 | 335-341 | Project 1: DNA sequence classifier with Naive Bayes (micro / macro / weighted F1) | `16` |
-| 36 | 342-351 | Project 2: COVID-19 classification (correlation, ROC-AUC, sensitivity, specificity, classification report) | see README, status |
+| 36 | 342-351 | Project 2: COVID-19 classification (correlation, ROC-AUC, sensitivity, specificity, classification report) | `17` |
 
 Note: the deck's agenda (slide 2) calls chapter 4.2 "Deep Learning", but the slides under 4.2 are the
 scikit-learn workflow. CNN, RNN and LSTM sit at the end of 4.1.
