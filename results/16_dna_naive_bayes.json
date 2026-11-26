@@ -1,0 +1,12 @@
+{
+  "human_accuracy": 0.9795,
+  "human_f1_macro": 0.9774,
+  "human_f1_weighted": 0.9794,
+  "chimp_accuracy": 0.9893,
+  "dog_accuracy": 0.9171,
+  "alpha": 0.1,
+  "ngram": 4,
+  "kmer": 6,
+  "n_human": 4380,
+  "bag_of_6mers_cv_f1": 0.609
+}

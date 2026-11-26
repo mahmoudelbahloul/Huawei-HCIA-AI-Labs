@@ -1,0 +1,8 @@
+{
+  "test_R2_sklearn": 0.902,
+  "test_MAE_sklearn": 6286.454,
+  "test_R2_keras_raw": 0.861,
+  "test_R2_keras_standardized": 0.903,
+  "n_train": 24,
+  "n_test": 6
+}

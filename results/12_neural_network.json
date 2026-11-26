@@ -1,0 +1,25 @@
+{
+  "forward_output_o1": 0.75136507,
+  "error_before": 0.298371109,
+  "error_after": 0.291027774,
+  "steps_to_1e3": {
+    "SGD": 139,
+    "Momentum": 82,
+    "AdaGrad": 22,
+    "RMSProp": 41,
+    "Adam": 77
+  },
+  "keras_optimizer_test_acc": {
+    "SGD": 0.9556,
+    "SGD + Momentum": 0.9667,
+    "AdaGrad": 0.9689,
+    "RMSProp": 0.9756,
+    "Adam": 0.9785
+  },
+  "small_data_test_acc": {
+    "baseline (no remedy)": 0.9418,
+    "L2 penalty 1e-3": 0.9422,
+    "Dropout 0.4": 0.9458,
+    "Early stopping (patience 5)": 0.9347
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "pima_test_accuracy": 0.724,
+  "pima_test_roc_auc": 0.824,
+  "pima_majority_baseline": 0.651,
+  "digits_test_accuracy": 0.9622,
+  "n_pima": 768,
+  "n_digits": 1797
+}

@@ -1,0 +1,9 @@
+{
+  "cv_roc_auc_default": 0.819,
+  "cv_roc_auc_grid": 0.839,
+  "cv_roc_auc_random": 0.839,
+  "test_accuracy": 0.708,
+  "test_roc_auc": 0.824,
+  "sensitivity": 0.478,
+  "specificity": 0.832
+}

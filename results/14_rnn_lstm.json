@@ -1,0 +1,7 @@
+{
+  "mae_yesterday": 6.21,
+  "mae_mean7": 5.66,
+  "mae_simplernn": 5.2,
+  "mae_lstm": 5.17,
+  "n_days": 365
+}

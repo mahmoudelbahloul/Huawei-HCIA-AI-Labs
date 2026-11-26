@@ -1,0 +1,6 @@
+{
+  "cv_accuracy_raw": 0.7015,
+  "cv_accuracy_engineered": 0.8339,
+  "cv_accuracy_top8": 0.8036,
+  "n_features_all": 16
+}

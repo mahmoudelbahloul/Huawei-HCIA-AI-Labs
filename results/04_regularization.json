@@ -1,0 +1,9 @@
+{
+  "best_degree_single_feature": 7,
+  "test_R2_no_reg": 0.791,
+  "test_R2_ridge": 0.887,
+  "test_R2_lasso": 0.891,
+  "test_R2_elasticnet": 0.891,
+  "lasso_zero_weights": 50,
+  "n_poly_features": 83
+}

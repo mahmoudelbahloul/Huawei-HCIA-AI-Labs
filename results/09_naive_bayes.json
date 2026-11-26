@@ -1,0 +1,9 @@
+{
+  "spam_precision": 0.966,
+  "spam_recall": 0.92,
+  "spam_f1": 0.942,
+  "bernoulli_spam_f1": 0.934,
+  "gaussian_penguins_accuracy": 0.98,
+  "n_messages": 5572,
+  "alpha": 2.0
+}

@@ -1,0 +1,5 @@
+data/human_data.txt
+data/chimp_data.txt
+data/dog_data.txt
+.ipynb_checkpoints/
+__pycache__/

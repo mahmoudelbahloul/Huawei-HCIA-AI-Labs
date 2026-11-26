@@ -1,0 +1,9 @@
+{
+  "kmeans3_ari": 0.799,
+  "hierarchical_ari": 0.913,
+  "best_silhouette_k": 2,
+  "pca_k_95": 29,
+  "pca_k_99": 41,
+  "digits_acc_all_features": 0.9622,
+  "digits_acc_pca": 0.96
+}

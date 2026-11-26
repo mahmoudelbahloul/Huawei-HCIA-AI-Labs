@@ -1,0 +1,7 @@
+{
+  "root_split": "Outlook",
+  "root_gain": 0.247,
+  "chosen_depth": 5,
+  "test_accuracy": 0.95,
+  "n": 333
+}

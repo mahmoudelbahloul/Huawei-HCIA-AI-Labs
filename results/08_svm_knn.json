@@ -1,0 +1,8 @@
+{
+  "svm_linear": 0.98,
+  "svm_poly": 0.9867,
+  "svm_rbf": 0.9911,
+  "knn_best_k": 1,
+  "knn_test_accuracy": 0.9844,
+  "n": 1797
+}

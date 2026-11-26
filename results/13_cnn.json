@@ -1,0 +1,7 @@
+{
+  "cnn_test_acc": 0.9844,
+  "cnn_params": 6090,
+  "dense_test_acc": 0.9793,
+  "dense_params": 9610,
+  "seeds": 3
+}

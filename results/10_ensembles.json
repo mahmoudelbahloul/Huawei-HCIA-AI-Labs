@@ -1,0 +1,9 @@
+{
+  "Decision_tree_test_auc": 0.628,
+  "Bagging_test_auc": 0.803,
+  "Random_Forest_test_auc": 0.811,
+  "AdaBoost_test_auc": 0.81,
+  "GBDT_test_auc": 0.808,
+  "best_model": "Random Forest (300)",
+  "n": 768
+}
