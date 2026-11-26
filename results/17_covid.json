@@ -1,14 +1,14 @@
 {
   "dataset": "Kaggle COVID-19 Dataset (Meir Nizri)",
-  "rows": 151077,
-  "positive_share": 0.44914182833919125,
+  "rows": 1048575,
+  "positive_share": 0.3738206613737692,
   "best_model": "Random Forest",
-  "Logistic Regression_auc": 0.6079270046860786,
-  "Logistic Regression_sensitivity": 0.5741654999631567,
-  "Logistic Regression_specificity": 0.5847401622108741,
-  "Logistic Regression_threshold": 0.49263282728963154,
-  "Random Forest_auc": 0.6148896055477087,
-  "Random Forest_sensitivity": 0.5312062486183774,
-  "Random Forest_specificity": 0.6331030339441274,
-  "Random Forest_threshold": 0.5093435801943889
+  "Logistic Regression_auc": 0.6300099264233365,
+  "Logistic Regression_sensitivity": 0.47871064850247463,
+  "Logistic Regression_specificity": 0.7080772774693684,
+  "Logistic Regression_threshold": 0.49588229194025263,
+  "Random Forest_auc": 0.6438761049550574,
+  "Random Forest_sensitivity": 0.44626001326598297,
+  "Random Forest_specificity": 0.7589305431811086,
+  "Random Forest_threshold": 0.5067273883802974
 }

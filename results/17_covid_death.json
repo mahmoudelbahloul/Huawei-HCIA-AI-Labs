@@ -1,0 +1,17 @@
+{
+  "positives": 391979,
+  "death_rate": 0.13836455524403093,
+  "best_model": "Gradient Boosting",
+  "without_PT_Logistic Regression_auc": 0.9119232579107392,
+  "without_PT_Logistic Regression_sensitivity": 0.858854982944593,
+  "without_PT_Logistic Regression_specificity": 0.826881226961169,
+  "without_PT_Random Forest_auc": 0.9129184599254878,
+  "without_PT_Random Forest_sensitivity": 0.8680741218770167,
+  "without_PT_Random Forest_specificity": 0.8201749840856267,
+  "without_PT_Gradient Boosting_auc": 0.9141944438100743,
+  "without_PT_Gradient Boosting_sensitivity": 0.866230294090532,
+  "without_PT_Gradient Boosting_specificity": 0.823491095353003,
+  "with_PT_Logistic Regression_auc": 0.9318597690259922,
+  "with_PT_Random Forest_auc": 0.9330934732179974,
+  "with_PT_Gradient Boosting_auc": 0.9340563675069754
+}
